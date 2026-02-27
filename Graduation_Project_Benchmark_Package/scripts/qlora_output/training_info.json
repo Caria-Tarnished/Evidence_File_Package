@@ -1,0 +1,10 @@
+{
+  "model_name": "deepseek-ai/deepseek-llm-7b-chat",
+  "num_epochs": 3,
+  "batch_size": 4,
+  "learning_rate": 0.0002,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "num_samples": 300,
+  "timestamp": "2026-02-10 07:12:54"
+}

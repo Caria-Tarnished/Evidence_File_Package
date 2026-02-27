@@ -1,0 +1,1 @@
+﻿{"object":"list","data":[{"id":"F:\\LLAMA\\models\\Qwen2.5-7B-Instruct\\Qwen2.5-7B-Instruct-Q4_K_M.gguf","object":"model","created":1772108054,"owned_by":"llamacpp","meta":{"vocab_type":2,"n_vocab":152064,"n_ctx_train":32768,"n_embd":3584,"n_params":7615616512,"size":4677120000}}]}

@@ -1,0 +1,180 @@
+{
+  "ts": "2026-02-27T17:46:12",
+  "project_root": "E:\\Projects\\Graduation_Project",
+  "db": "finance_analysis.db",
+  "ticker": "XAUUSD",
+  "event_time": "2026-01-31 07:59:00",
+  "device": "cpu",
+  "cache_enabled": false,
+  "engine_note": "loaded_from: E:\\Projects\\Graduation_Project\\models\\bert_3cls\\best",
+  "n": 20,
+  "warmup": 3,
+  "summary": {
+    "total": {
+      "n": 20,
+      "p50_ms": 526.176,
+      "p95_ms": 571.675,
+      "min_ms": 502.863,
+      "max_ms": 581.369,
+      "avg_ms": 531.272
+    },
+    "get_market_context": {
+      "n": 20,
+      "p50_ms": 3.0,
+      "p95_ms": 4.0,
+      "min_ms": 2.0,
+      "max_ms": 4.0,
+      "avg_ms": 3.2
+    },
+    "sentiment_analysis": {
+      "n": 20,
+      "p50_ms": 522.0,
+      "p95_ms": 567.5,
+      "min_ms": 498.0,
+      "max_ms": 577.0,
+      "avg_ms": 526.9
+    }
+  },
+  "runs": [
+    {
+      "total_ms": 550.009,
+      "tool_ms": {
+        "get_market_context": 3.0,
+        "sentiment_analysis": 546.0
+      }
+    },
+    {
+      "total_ms": 528.148,
+      "tool_ms": {
+        "get_market_context": 3.0,
+        "sentiment_analysis": 524.0
+      }
+    },
+    {
+      "total_ms": 571.165,
+      "tool_ms": {
+        "get_market_context": 3.0,
+        "sentiment_analysis": 567.0
+      }
+    },
+    {
+      "total_ms": 524.204,
+      "tool_ms": {
+        "get_market_context": 3.0,
+        "sentiment_analysis": 520.0
+      }
+    },
+    {
+      "total_ms": 544.026,
+      "tool_ms": {
+        "get_market_context": 2.0,
+        "sentiment_analysis": 540.0
+      }
+    },
+    {
+      "total_ms": 516.784,
+      "tool_ms": {
+        "get_market_context": 4.0,
+        "sentiment_analysis": 512.0
+      }
+    },
+    {
+      "total_ms": 534.496,
+      "tool_ms": {
+        "get_market_context": 4.0,
+        "sentiment_analysis": 530.0
+      }
+    },
+    {
+      "total_ms": 531.706,
+      "tool_ms": {
+        "get_market_context": 3.0,
+        "sentiment_analysis": 528.0
+      }
+    },
+    {
+      "total_ms": 521.692,
+      "tool_ms": {
+        "get_market_context": 3.0,
+        "sentiment_analysis": 517.0
+      }
+    },
+    {
+      "total_ms": 518.185,
+      "tool_ms": {
+        "get_market_context": 3.0,
+        "sentiment_analysis": 514.0
+      }
+    },
+    {
+      "total_ms": 502.863,
+      "tool_ms": {
+        "get_market_context": 3.0,
+        "sentiment_analysis": 498.0
+      }
+    },
+    {
+      "total_ms": 529.195,
+      "tool_ms": {
+        "get_market_context": 3.0,
+        "sentiment_analysis": 525.0
+      }
+    },
+    {
+      "total_ms": 517.754,
+      "tool_ms": {
+        "get_market_context": 4.0,
+        "sentiment_analysis": 512.0
+      }
+    },
+    {
+      "total_ms": 516.789,
+      "tool_ms": {
+        "get_market_context": 4.0,
+        "sentiment_analysis": 513.0
+      }
+    },
+    {
+      "total_ms": 532.368,
+      "tool_ms": {
+        "get_market_context": 3.0,
+        "sentiment_analysis": 528.0
+      }
+    },
+    {
+      "total_ms": 551.255,
+      "tool_ms": {
+        "get_market_context": 3.0,
+        "sentiment_analysis": 547.0
+      }
+    },
+    {
+      "total_ms": 514.972,
+      "tool_ms": {
+        "get_market_context": 3.0,
+        "sentiment_analysis": 511.0
+      }
+    },
+    {
+      "total_ms": 520.352,
+      "tool_ms": {
+        "get_market_context": 3.0,
+        "sentiment_analysis": 516.0
+      }
+    },
+    {
+      "total_ms": 581.369,
+      "tool_ms": {
+        "get_market_context": 3.0,
+        "sentiment_analysis": 577.0
+      }
+    },
+    {
+      "total_ms": 518.117,
+      "tool_ms": {
+        "get_market_context": 4.0,
+        "sentiment_analysis": 513.0
+      }
+    }
+  ]
+}

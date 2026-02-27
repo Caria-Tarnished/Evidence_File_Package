@@ -1,0 +1,41 @@
+{
+  "dry_run": true,
+  "enabled_account_types": ["SPOT", "UM_FUTURES"],
+  "exchange": {
+    "name": "binance",
+    "key": "",
+    "secret": "",
+    "um_key": "",
+    "um_secret": "",
+    "proxies": {
+      "http": null,
+      "https": null
+    }
+  },
+  "trading_defaults": {
+    "position_mode": "ONE_WAY",
+    "margin_mode": "ISOLATED",
+    "leverage": 1,
+    "leverage_by_symbol": {}
+  },
+  "market_data": {
+    "provider": "ccxt",
+    "ccxt_min_interval_s": 0.15,
+    "ccxt_max_retries": 2,
+    "ws_idle_ttl_s": 60.0
+  },
+  "strategy_runner": {
+    "poll_interval_s": 2.0,
+    "watchdog_interval_s": 5.0,
+    "heartbeat_timeout_s": 30.0,
+    "heartbeat_write_interval_s": 2.0,
+    "cancel_timeout_s": 5.0,
+    "max_active_runs": 10,
+    "max_consecutive_errors": 50,
+    "error_cooldown_s": 2.0,
+    "auto_restart_on_heartbeat_timeout": false,
+    "auto_restart_max_attempts": 0,
+    "auto_restart_window_s": 600,
+    "auto_restart_cooldown_s": 10.0
+  }
+}

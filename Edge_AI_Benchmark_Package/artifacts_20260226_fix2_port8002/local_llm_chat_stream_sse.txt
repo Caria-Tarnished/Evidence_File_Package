@@ -1,0 +1,389 @@
+﻿event: token
+data: -
+
+event: token
+data:  [
+
+event: token
+data: 0
+
+event: token
+data: 0
+
+event: token
+data: :
+
+event: token
+data: 0
+
+event: token
+data: 0
+
+event: token
+data: :
+
+event: token
+data: 5
+
+event: token
+data: 2
+
+event: token
+data: .
+
+event: token
+data: 1
+
+event: token
+data: 4
+
+event: token
+data: 0
+
+event: token
+data:  -
+
+event: token
+data:  
+
+event: token
+data: 0
+
+event: token
+data: 0
+
+event: token
+data: :
+
+event: token
+data: 0
+
+event: token
+data: 1
+
+event: token
+data: :
+
+event: token
+data: 5
+
+event: token
+data: 0
+
+event: token
+data: .
+
+event: token
+data: 2
+
+event: token
+data: 4
+
+event: token
+data: 0
+
+event: token
+data: ]
+
+event: token
+data:  
+
+event: token
+data: 三个月
+
+event: token
+data: 不
+
+event: token
+data: 学习
+
+event: token
+data: 就
+
+event: token
+data: 赶
+
+event: token
+data: 不上
+
+event: token
+data: 潮流
+
+event: token
+data: ，
+
+event: token
+data: 强调
+
+event: token
+data: 了
+
+event: token
+data: 学习
+
+event: token
+data: 的重要性
+
+event: token
+data: 。
+
+
+event: token
+data:  
+
+event: token
+data:  -
+
+event: token
+data:  概
+
+event: token
+data: 述
+
+event: token
+data: 了
+
+event: token
+data: 论文
+
+event: token
+data: 的
+
+event: token
+data: 目录
+
+event: token
+data: 结构
+
+event: token
+data: ，
+
+event: token
+data: 包括
+
+event: token
+data: 模型
+
+event: token
+data: 的发展
+
+event: token
+data: 路径
+
+event: token
+data: 、
+
+event: token
+data: 具体
+
+event: token
+data: 应用
+
+event: token
+data: 、
+
+event: token
+data: 资源
+
+event: token
+data: 库
+
+event: token
+data: 、
+
+event: token
+data: 评估
+
+event: token
+data: 标准
+
+event: token
+data: 和
+
+event: token
+data: 挑战
+
+event: token
+data: 。
+
+
+event: token
+data:  
+
+event: token
+data:  -
+
+event: token
+data:  
+
+event: token
+data: 介绍了
+
+event: token
+data: 大
+
+event: token
+data: 模型
+
+event: token
+data: （
+
+event: token
+data: 如
+
+event: token
+data: G
+
+event: token
+data: VT
+
+event: token
+data: 类
+
+event: token
+data: 、
+
+event: token
+data: B
+
+event: token
+data: IRT
+
+event: token
+data: 等
+
+event: token
+data: ）
+
+event: token
+data: 的发展
+
+event: token
+data: 历程
+
+event: token
+data: 。
+
+
+event: token
+data:  
+
+event: token
+data:  -
+
+event: token
+data:  提
+
+event: token
+data: 到了
+
+event: token
+data: 模型
+
+event: token
+data: 的应用
+
+event: token
+data: 领域
+
+event: token
+data: ，
+
+event: token
+data: 如
+
+event: token
+data: 视觉
+
+event: token
+data: 分析
+
+event: token
+data: 、
+
+event: token
+data: 推理
+
+event: token
+data: 、
+
+event: token
+data: 多
+
+event: token
+data: 智能
+
+event: token
+data: 体
+
+event: token
+data: 等
+
+event: token
+data: 。
+
+
+event: token
+data: -
+
+event: token
+data:  [
+
+event: token
+data: 0
+
+event: token
+data: 0
+
+event: token
+data: :
+
+event: token
+data: 1
+
+event: token
+data: 0
+
+event: token
+data: :
+
+event: token
+data: 2
+
+event: token
+data: 4
+
+event: token
+data: .
+
+event: token
+data: 7
+
+event: token
+data: 2
+
+event: token
+data: 0
+
+event: token
+data:  -
+
+event: token
+data:  
+
+event: token
+data: 0
+
+event: token
+data: 0
+
+event: token
+data: :
+
+event: token
+data: 1
+
+event: done
+data: {"video_id": "e336730b-3697-47d6-982f-b7b851c2ff51", "query": "Create a bullet-point outline and include referenced time ranges.", "mode": "rag", "answer": "- [00:00:52.140 - 00:01:50.240] 三个月不学习就赶不上潮流，强调了学习的重要性。\n  - 概述了论文的目录结构，包括模型的发展路径、具体应用、资源库、评估标准和挑战。\n  - 介绍了大模型（如GVT类、BIRT等）的发展历程。\n  - 提到了模型的应用领域，如视觉分析、推理、多智能体等。\n- [00:10:24.720 - 00:1", "citations": [{"chunk_id": "e336730b-3697-47d6-982f-b7b851c2ff51:2", "score": 0.00578660209481777, "start_time": 52.14, "end_time": 110.24, "text": "三个月不学习就赶不上留少期 诸位做AI的 做量化的 你觉得你能 負得起落後的責任嘛 所以我們翻來覆去的拿一些最新的論文給大家講 這篇論文我們先來看一下它的目錄 所以為什麼說像小冊子它列得非常清楚 先是把模型的發展路徑講了一遍 順便說一句 這個大模型不光指的GVT類的 它是從BIRT還是講的 第二部分就是具體的應用 然後比如說視學分析 推理MultiAgent 然後它又列了一個資源庫 就是代碼R數據 然後評測標準 後面聊了一下挑戰 我們按照慣例跳過宗數 直接來到它這個圖 這個圖它說是描述了本文的脈絡 就是大模型站中間 一般說是Lama,ChangeGVT還是BIRT也好 左邊是相關的資源 比如說模型本身 比如說數據 比如說這些代碼R", "metadata": {"start_time": 52.14, "embed_model": "hash", "chunk_index": 2, "video_id": "e336730b-3697-47d6-982f-b7b851c2ff51", "end_time": 110.24, "content_hash": "5504f0d9a24f2043a6ac3a101d6c2965ff03bdf7e33fccdf91d23205929dce8c"}}, {"chunk_id": "e336730b-3697-47d6-982f-b7b851c2ff51:13", "score": 0.005422436389631709, "start_time": 624.72, "end_time": 688.84, "text": "并且把它化用到你自己的领域里 帮你赚钱就好了 你的任务不是facebook发论文 所以 大家没有必要觉得 说自己就是仅跟别人天天靠 模改别人模型为主 这不丢人 不过说模改别人模型 就模改别人策略 我每天读那么多论文 目的不就是为了开拓思路 然后 一次其他自己搞策略 这不就是某种意义上的 模改别人策略吗 你只要赚钱就行 管那么多干嘛对吧 那这也要有意思 有模型是叫MSLM 这个模型是 香港科技大的研修者做的 他们 好像做出这种模型来以后呢是很多用于做fundamental这种研究 就是如果你做基本面研究而不是说特别量化的特别低频交易 可以考虑这个东西 比如说你可以给他一堆研报 然后你就问那么这个行业在过去两个季度 为什么operative margin会降了这么多 他自动总结回答那个效果 在论文里号称是BGVT4 还有另外一个什么叫anthropic肯定公司还是要好的", "metadata": {"chunk_index": 13, "start_time": 624.72, "content_hash": "089706d907868f4a08a0440c2d7f5644d76a65de4787d8514dcd6630a303fec4", "video_id": "e336730b-3697-47d6-982f-b7b851c2ff51", "end_time": 688.84, "embed_model": "hash"}}, {"chunk_id": "e336730b-3697-47d6-982f-b7b851c2ff51:4", "score": 0.005231817009025396, "start_time": 149.8, "end_time": 209.88, "text": "做了很多尝试 这里面真的是万花齐放 我们从头开始讲 他说虽然说Bort大模型 LRP GPT 取得很好的成就 这些是OpenDomain 但是实际业界里面有各种需求 需要你在金融领域做打磨各自的 这个就这领域的模型 它分成了这么几类 一个是GPT家族 一个是Bort家族 还有一个是Lama家族 其实GPT的Lama就算是一个家族 都是生成類的 那GPT它前面就說 具有代表性的金融類的 就是叫Plutus這麼一個模型 這模型好處在於有兩部分 第一是生成策略 第二是解釋策略 第一個生成策略部分叫Plutus Gen 它可以通過什麼方法 它有一個專家庫 然後有的專家負責做Sentimental Analysis 有的做Fundamental 有的做其他的 反正就是把數據導入到專家庫裡面 估計是用了Multi-Agent的辦法", "metadata": {"chunk_index": 4, "video_id": "e336730b-3697-47d6-982f-b7b851c2ff51", "content_hash": "8e7c48309a8a0c3c633403ca06143e6a7e4f3fadb21f0b532abc3192fbd4cff0", "start_time": 149.8, "end_time": 209.88, "embed_model": "hash"}}, {"chunk_id": "e336730b-3697-47d6-982f-b7b851c2ff51:7", "score": 0.004829493869985686, "start_time": 312.92, "end_time": 373.52, "text": "最新大模型的这种效果 那就可以了 你除非想发论文对吧 只有不赚钱 策略才发论文 你赚钱谁去发论文 能用好就行 你甭管是BIRD还是GPT 管它18年的还是08年还是28年 能用就好 我回来看BIRD BIRD最有名的金融领域 就是分BIRD系列 你看它列举了三个模型 所以以后再跟你聊起来 你说分BIRD 你要问它是哪个分BIRD 1920 2021年分别是迭代了三次 我忘了是不是同一组人研究的 这个不重要 但重要是你看清它的发展脉络 第一代分BIRD 就是说它就用了很多金融数据 而且它用的是Continuous Pre-Trend 或者叫Re-Trend的办法 不是从头吹的 20年的分BIRD 它用的是Trended from scratch 就是Pre-Trend完全模拟了BIRD那种 什么都没有从头开始吹的这种方式 而且数据库也增大 分BIRD而已 他可能吸收了前面两个教训 也吸收两个前面的精华点 就是他用了这种开放领域和金融领域 两个混合的方式来训练 有可能他觉得 模型的很多能力", "metadata": {"end_time": 373.52, "content_hash": "3c9071b6529f2d6ddb78a97cdc3de856577b41284a04b0c31b8b9140812b6160", "video_id": "e336730b-3697-47d6-982f-b7b851c2ff51", "chunk_index": 7, "embed_model": "hash", "start_time": 312.92}}, {"chunk_id": "e336730b-3697-47d6-982f-b7b851c2ff51:8", "score": 0.004395675153596437, "start_time": 363.92, "end_time": 424.86, "text": "就是他用了这种开放领域和金融领域 两个混合的方式来训练 有可能他觉得 模型的很多能力 其实来自于非金融领域 所以就这么训练 相当于提供更多的这种普遍 行吧 这有一个很有模型的 很有意思的模型叫梦子 不 这一看名字就是华人学者 他的亮点在于说 他用的Roberta 作为基础模型 如果说Roberta是一个加强版的Bert 那梦子可以算是一个加强版的粉Bert 那后面是T5模型 T5模型你可以看作是 Google做了一个incoder decoder拼在一起 Bert Incoder代表 GPT是Decoder代表 我看认为把这两块拼起来 加上海量资源和算力 理论上是可以打败GPT的 但目前好像还没有人试这个东西 那我们就看吧 看了还以后 有没有人能超过这玩意 那这只出一个大模型 大模型是基于T5做的 也叫BBT是一家中国公司做的", "metadata": {"start_time": 363.92, "content_hash": "a5136fa1fce190ed9258b9c8b468312fced7d3b62a2ff63aa99755168590c0a8", "end_time": 424.86, "video_id": "e336730b-3697-47d6-982f-b7b851c2ff51", "chunk_index": 8, "embed_model": "hash"}}]}
+
+

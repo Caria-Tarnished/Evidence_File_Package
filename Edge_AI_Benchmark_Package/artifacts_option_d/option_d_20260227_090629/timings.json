@@ -1,0 +1,13 @@
+﻿{
+    "base_url":  "http://127.0.0.1:8002",
+    "video_id":  "e336730b-3697-47d6-982f-b7b851c2ff51",
+    "created_at":  "2026-02-27T09:06:29",
+    "from_scratch":  false,
+    "create_status_code":  200,
+    "job_id":  null,
+    "job_status":  "",
+    "elapsed_ms_total":  148.6407,
+    "outline_is_array":  false,
+    "note":  "NO_JOB_ID",
+    "out_dir":  "artifacts_option_d\\option_d_20260227_090629"
+}

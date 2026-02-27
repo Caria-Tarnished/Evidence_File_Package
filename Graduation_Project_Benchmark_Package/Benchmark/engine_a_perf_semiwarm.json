@@ -1,0 +1,201 @@
+{
+  "ts": "2026-02-27T20:05:29",
+  "project_root": "E:\\Projects\\Graduation_Project",
+  "db": "finance_analysis.db",
+  "ticker": "XAUUSD",
+  "event_time": "2026-01-31 07:59:00",
+  "device": "cpu",
+  "cache_enabled": true,
+  "avoid_query_cache": true,
+  "engine_note": "loaded_from: E:\\Projects\\Graduation_Project\\models\\bert_3cls\\best",
+  "n": 20,
+  "warmup": 3,
+  "summary": {
+    "total": {
+      "n": 20,
+      "p50_ms": 364.294,
+      "p95_ms": 377.418,
+      "min_ms": 268.639,
+      "max_ms": 387.839,
+      "avg_ms": 338.97
+    },
+    "get_market_context": {
+      "n": 20,
+      "p50_ms": 0.0,
+      "p95_ms": 0.0,
+      "min_ms": 0.0,
+      "max_ms": 0.0,
+      "avg_ms": 0.0
+    },
+    "sentiment_analysis": {
+      "n": 20,
+      "p50_ms": 364.0,
+      "p95_ms": 377.5,
+      "min_ms": 267.0,
+      "max_ms": 387.0,
+      "avg_ms": 338.25
+    }
+  },
+  "runs": [
+    {
+      "total_ms": 290.078,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 289.0
+      }
+    },
+    {
+      "total_ms": 285.852,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 286.0
+      }
+    },
+    {
+      "total_ms": 284.889,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 284.0
+      }
+    },
+    {
+      "total_ms": 274.525,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 273.0
+      }
+    },
+    {
+      "total_ms": 268.639,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 267.0
+      }
+    },
+    {
+      "total_ms": 274.521,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 274.0
+      }
+    },
+    {
+      "total_ms": 300.858,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 300.0
+      }
+    },
+    {
+      "total_ms": 376.869,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 377.0
+      }
+    },
+    {
+      "total_ms": 387.839,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 387.0
+      }
+    },
+    {
+      "total_ms": 367.698,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 367.0
+      }
+    },
+    {
+      "total_ms": 373.42,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 373.0
+      }
+    },
+    {
+      "total_ms": 364.886,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 364.0
+      }
+    },
+    {
+      "total_ms": 363.998,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 363.0
+      }
+    },
+    {
+      "total_ms": 356.896,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 356.0
+      }
+    },
+    {
+      "total_ms": 363.721,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 364.0
+      }
+    },
+    {
+      "total_ms": 364.59,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 364.0
+      }
+    },
+    {
+      "total_ms": 374.821,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 375.0
+      }
+    },
+    {
+      "total_ms": 367.736,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 367.0
+      }
+    },
+    {
+      "total_ms": 369.299,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 368.0
+      }
+    },
+    {
+      "total_ms": 368.272,
+      "cached": false,
+      "tool_ms": {
+        "get_market_context": 0.0,
+        "sentiment_analysis": 367.0
+      }
+    }
+  ]
+}

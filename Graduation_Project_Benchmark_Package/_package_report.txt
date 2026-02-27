@@ -1,0 +1,39 @@
+﻿Package created at: 2026-02-27T22:07:20
+Size limit: 20 MB
+COPY: Benchmark\Graduation_Project_Benchmark.md | 54.15 KB
+COPY: Benchmark\perf_engine_a.py | 10.5 KB
+COPY: Benchmark\engine_a_perf_nocache.json | 3.71 KB
+COPY: Benchmark\engine_a_perf_cache_fixed.json | 3.18 KB
+COPY: Benchmark\engine_a_perf_semiwarm.json | 4.2 KB
+COPY: data\reports\chunks.json | 599.67 KB
+COPY: data\reports\chroma_db\.gitkeep | 0.06 KB
+COPY: data\reports\chroma_db\chroma.sqlite3 | 6252 KB
+COPY: data\reports\chroma_db\1c064d9b-4280-4dfc-93ec-0cdea9e0a681\data_level0.bin | 413.67 KB
+COPY: data\reports\chroma_db\1c064d9b-4280-4dfc-93ec-0cdea9e0a681\header.bin | 0.1 KB
+COPY: data\reports\chroma_db\1c064d9b-4280-4dfc-93ec-0cdea9e0a681\length.bin | 0.39 KB
+COPY: data\reports\chroma_db\1c064d9b-4280-4dfc-93ec-0cdea9e0a681\link_lists.bin | 0 KB
+COPY: scripts\qlora_output\adapter_config.json | 0.64 KB
+COPY: scripts\qlora_output\adapter_model.safetensors | 15375.54 KB
+COPY: scripts\qlora_output\README.md | 4.99 KB
+COPY: scripts\qlora_output\special_tokens_map.json | 0.36 KB
+COPY: scripts\qlora_output\tokenizer.json | 7328.07 KB
+COPY: scripts\qlora_output\tokenizer_config.json | 3.45 KB
+COPY: scripts\qlora_output\training_info.json | 0.21 KB
+COPY: scripts\qlora_output\checkpoint-50\adapter_config.json | 0.64 KB
+COPY: scripts\qlora_output\checkpoint-50\adapter_model.safetensors | 15375.54 KB
+COPY: scripts\qlora_output\checkpoint-50\optimizer.pt | 7939.01 KB
+COPY: scripts\qlora_output\checkpoint-50\README.md | 4.99 KB
+COPY: scripts\qlora_output\checkpoint-50\rng_state.pth | 14.3 KB
+COPY: scripts\qlora_output\checkpoint-50\scheduler.pt | 1.43 KB
+COPY: scripts\qlora_output\checkpoint-50\trainer_state.json | 1.49 KB
+COPY: scripts\qlora_output\checkpoint-50\training_args.bin | 5.58 KB
+COPY: scripts\qlora_output\checkpoint-54\adapter_config.json | 0.64 KB
+COPY: scripts\qlora_output\checkpoint-54\adapter_model.safetensors | 15375.54 KB
+COPY: scripts\qlora_output\checkpoint-54\optimizer.pt | 7939.01 KB
+COPY: scripts\qlora_output\checkpoint-54\README.md | 4.99 KB
+COPY: scripts\qlora_output\checkpoint-54\rng_state.pth | 14.3 KB
+COPY: scripts\qlora_output\checkpoint-54\scheduler.pt | 1.43 KB
+COPY: scripts\qlora_output\checkpoint-54\trainer_state.json | 1.48 KB
+COPY: scripts\qlora_output\checkpoint-54\training_args.bin | 5.58 KB
+SKIP(>limit): finance_analysis.db | 253.48 MB
+DONE

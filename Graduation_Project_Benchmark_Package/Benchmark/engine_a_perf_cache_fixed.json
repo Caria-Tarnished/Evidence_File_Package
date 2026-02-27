@@ -1,0 +1,180 @@
+{
+  "ts": "2026-02-27T17:57:29",
+  "project_root": "E:\\Projects\\Graduation_Project",
+  "db": "finance_analysis.db",
+  "ticker": "XAUUSD",
+  "event_time": "2026-01-31 07:59:00",
+  "device": "cpu",
+  "cache_enabled": true,
+  "engine_note": "loaded_from: E:\\Projects\\Graduation_Project\\models\\bert_3cls\\best",
+  "n": 20,
+  "warmup": 3,
+  "summary": {
+    "total": {
+      "n": 20,
+      "p50_ms": 0.014,
+      "p95_ms": 0.02,
+      "min_ms": 0.013,
+      "max_ms": 0.024,
+      "avg_ms": 0.015
+    },
+    "get_market_context": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "min_ms": null,
+      "max_ms": null,
+      "avg_ms": null
+    },
+    "sentiment_analysis": {
+      "n": 0,
+      "p50_ms": null,
+      "p95_ms": null,
+      "min_ms": null,
+      "max_ms": null,
+      "avg_ms": null
+    }
+  },
+  "runs": [
+    {
+      "total_ms": 0.024,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.02,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.017,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.019,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.019,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.016,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.014,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.015,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.014,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.014,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.014,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.014,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.014,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.013,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.013,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.013,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.013,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.013,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.013,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    },
+    {
+      "total_ms": 0.013,
+      "cached": true,
+      "tool_ms": {
+        "cache_hit": 0.0
+      }
+    }
+  ]
+}

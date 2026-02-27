@@ -1,0 +1,16 @@
+﻿{
+    "id":  "150adf8c-e94f-45dc-9898-616810ea2695",
+    "video_id":  "e336730b-3697-47d6-982f-b7b851c2ff51",
+    "job_type":  "index",
+    "status":  "completed",
+    "progress":  1.0,
+    "message":  "completed",
+    "params_json":  "{\"from_scratch\": true}",
+    "result_json":  null,
+    "error_code":  null,
+    "error_message":  null,
+    "created_at":  "2026-02-26 12:07:49",
+    "updated_at":  "2026-02-26 12:07:53.311",
+    "started_at":  "2026-02-26 12:07:49",
+    "completed_at":  "2026-02-26 12:07:53"
+}

@@ -1,0 +1,147 @@
+﻿[
+    {
+        "rel":  "Benchmark\\Edge_AI_Benchmark.md",
+        "bytes":  56967,
+        "mb":  0.05
+    },
+    {
+        "rel":  "scripts\\run_llama_server.ps1",
+        "bytes":  5535,
+        "mb":  0.01
+    },
+    {
+        "rel":  "scripts\\run_local_stack.ps1",
+        "bytes":  8870,
+        "mb":  0.01
+    },
+    {
+        "rel":  "scripts\\local_llm_e2e_test.ps1",
+        "bytes":  9012,
+        "mb":  0.01
+    },
+    {
+        "rel":  "scripts\\q4_q5_compare_minimal.ps1",
+        "bytes":  12252,
+        "mb":  0.01
+    },
+    {
+        "rel":  "scripts\\outline_raw_sample.ps1",
+        "bytes":  6372,
+        "mb":  0.01
+    },
+    {
+        "rel":  "scripts\\summarize_time_once.ps1",
+        "bytes":  4079,
+        "mb":  0
+    },
+    {
+        "rel":  "scripts\\diagnostics_and_export_markdown.ps1",
+        "bytes":  2691,
+        "mb":  0
+    },
+    {
+        "rel":  "scripts\\rag_citations_sample_test.ps1",
+        "bytes":  4076,
+        "mb":  0
+    },
+    {
+        "rel":  "scripts\\restart_recovery_test.ps1",
+        "bytes":  9228,
+        "mb":  0.01
+    },
+    {
+        "rel":  "scripts\\keyframes_e2e_once.ps1",
+        "bytes":  4353,
+        "mb":  0
+    },
+    {
+        "rel":  "artifacts_option_outline\\outline_batch_20260227_102343\\summary.json",
+        "bytes":  5379,
+        "mb":  0.01
+    },
+    {
+        "rel":  "artifacts_rag_citations_sample\\rag_citations_20260226_220523\\summary.json",
+        "bytes":  2029,
+        "mb":  0
+    },
+    {
+        "rel":  "artifacts_option_d\\option_d_20260227_090629\\timings.json",
+        "bytes":  421,
+        "mb":  0
+    },
+    {
+        "rel":  "artifacts_option_d\\option_d_20260227_090629\\video_summary.json",
+        "bytes":  30425,
+        "mb":  0.03
+    },
+    {
+        "rel":  "artifacts_option_d\\option_d_20260227_090629\\video_outline.json",
+        "bytes":  11224,
+        "mb":  0.01
+    },
+    {
+        "rel":  "artifacts_option_d\\option_d_20260227_094917\\timings.json",
+        "bytes":  457,
+        "mb":  0
+    },
+    {
+        "rel":  "artifacts_option_d\\option_d_20260227_094917\\video_summary.json",
+        "bytes":  26446,
+        "mb":  0.03
+    },
+    {
+        "rel":  "artifacts_option_d\\option_d_20260227_094917\\video_outline.json",
+        "bytes":  10139,
+        "mb":  0.01
+    },
+    {
+        "rel":  "artifacts_20260226_fix2_port8002\\restart_recovery_created_29e4c71d-7a69-4a60-aad5-90d733b3e79c.json",
+        "bytes":  517,
+        "mb":  0
+    },
+    {
+        "rel":  "artifacts_20260226_fix2_port8002\\restart_recovery_running_before_restart_29e4c71d-7a69-4a60-aad5-90d733b3e79c.json",
+        "bytes":  587,
+        "mb":  0
+    },
+    {
+        "rel":  "artifacts_20260226_fix2_port8002\\restart_recovery_after_restart_29e4c71d-7a69-4a60-aad5-90d733b3e79c.json",
+        "bytes":  562,
+        "mb":  0
+    },
+    {
+        "rel":  "artifacts_20260226_fix2_port8002\\restart_recovery_final_29e4c71d-7a69-4a60-aad5-90d733b3e79c.json",
+        "bytes":  566,
+        "mb":  0
+    },
+    {
+        "rel":  "artifacts_20260226_fix2_port8002\\index_chat_index_final_150adf8c-e94f-45dc-9898-616810ea2695.json",
+        "bytes":  536,
+        "mb":  0
+    },
+    {
+        "rel":  "artifacts_20260226_fix2_port8002\\index_chat_search_200.json",
+        "bytes":  9052,
+        "mb":  0.01
+    },
+    {
+        "rel":  "artifacts_20260226_fix2_port8002\\index_chat_chunks_e336730b-3697-47d6-982f-b7b851c2ff51.json",
+        "bytes":  7006,
+        "mb":  0.01
+    },
+    {
+        "rel":  "artifacts_20260226_fix2_port8002\\llama_models_20260226_201400.json",
+        "bytes":  287,
+        "mb":  0
+    },
+    {
+        "rel":  "artifacts_20260226_fix2_port8002\\local_llm_chat_200.json",
+        "bytes":  9733,
+        "mb":  0.01
+    },
+    {
+        "rel":  "artifacts_20260226_fix2_port8002\\local_llm_chat_stream_sse.txt",
+        "bytes":  10103,
+        "mb":  0.01
+    }
+]
